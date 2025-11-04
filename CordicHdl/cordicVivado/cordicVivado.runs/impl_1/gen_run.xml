@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcsg324-2" LaunchTime="1714569281">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-DCP" Name="PrepareInputs_routed.dcp"/>
+  <File Type="ROUTE-STATUS" Name="PrepareInputs_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="PrepareInputs_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="PrepareInputs_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="PrepareInputs_power_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="PrepareInputs_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="PrepareInputs_drc_routed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="PrepareInputs_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="PrepareInputs_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="PrepareInputs_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="PrepareInputs_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="PrepareInputs_io_placed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="PrepareInputs_route_status.pb"/>
+  <File Type="BG-BIT" Name="PrepareInputs.bit"/>
+  <File Type="PDI-FILE" Name="PrepareInputs.pdi"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="PrepareInputs_routed_bb.dcp"/>
+  <File Type="BG-BGN" Name="PrepareInputs.bgn"/>
+  <File Type="RCFI_FILE" Name="PrepareInputs.rcfi"/>
+  <File Type="ROUTE-ERROR-DCP" Name="PrepareInputs_routed_error.dcp"/>
+  <File Type="BG-DRC" Name="PrepareInputs.drc"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="PrepareInputs_timing_summary_routed.rpt"/>
+  <File Type="BG-BIN" Name="PrepareInputs.bin"/>
+  <File Type="CFI_FILE" Name="PrepareInputs.cfi"/>
+  <File Type="OPT-DRC" Name="PrepareInputs_drc_opted.rpt"/>
+  <File Type="RDI-RDI" Name="PrepareInputs.vdi"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="PrepareInputs_timing_summary_postroute_physopted.pb"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="PrepareInputs_postroute_physopted.rqs"/>
+  <File Type="ROUTE-TIMING-PB" Name="PrepareInputs_timing_summary_routed.pb"/>
+  <File Type="PA-TCL" Name="PrepareInputs.tcl"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="PrepareInputs_bus_skew_routed.pb"/>
+  <File Type="BITSTR-MSK" Name="PrepareInputs.msk"/>
+  <File Type="RNPI_FILE" Name="PrepareInputs.rnpi"/>
+  <File Type="OPT-HWDEF" Name="PrepareInputs.hwdef"/>
+  <File Type="ROUTE-TIMING-RPX" Name="PrepareInputs_timing_summary_routed.rpx"/>
+  <File Type="REPORTS-TCL" Name="PrepareInputs_reports.tcl"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="PrepareInputs_bus_skew_routed.rpx"/>
+  <File Type="BITSTR-RBT" Name="PrepareInputs.rbt"/>
+  <File Type="NPI_FILE" Name="PrepareInputs.npi"/>
+  <File Type="BITSTR-NKY" Name="PrepareInputs.nky"/>
+  <File Type="RBD_FILE" Name="PrepareInputs.rbd"/>
+  <File Type="BITSTR-BMM" Name="PrepareInputs_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="PrepareInputs.mmi"/>
+  <File Type="BITSTR-SYSDEF" Name="PrepareInputs.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="PrepareInputs.ltx"/>
+  <File Type="ROUTE-SIMILARITY" Name="PrepareInputs_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="PrepareInputs_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="PrepareInputs_bus_skew_routed.rpt"/>
+  <File Type="OPT-DCP" Name="PrepareInputs_opt.dcp"/>
+  <File Type="PLACE-DCP" Name="PrepareInputs_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="PrepareInputs_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="PrepareInputs_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="PrepareInputs_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="PrepareInputs_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="PrepareInputs_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="PrepareInputs_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="PrepareInputs_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="PrepareInputs_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="PrepareInputs_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="PrepareInputs_bus_skew_postroute_physopted.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="PrepareInputs_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="PrepareInputs_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="PrepareInputs_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="PrepareInputs_methodology_drc_routed.rpx"/>
+  <File Type="BOOT-PDI-FILE" Name="PrepareInputs_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="PrepareInputs_pld.pdi"/>
+  <File Type="ROUTE-RQS" Name="PrepareInputs_routed.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/PrepareInputs.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/Iteration.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/Cordic.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="PrepareInputs"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/Iteration.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2023"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
+  </Strategy>
+</GenRun>

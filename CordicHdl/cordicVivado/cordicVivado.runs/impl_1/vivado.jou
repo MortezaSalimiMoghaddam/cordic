@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Wed May  1 16:44:43 2024
+# Process ID: 53486
+# Current directory: /home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.runs/impl_1
+# Command line: vivado -log PrepareInputs.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source PrepareInputs.tcl -notrace
+# Log file: /home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.runs/impl_1/PrepareInputs.vdi
+# Journal file: /home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.runs/impl_1/vivado.jou
+# Running On: parto1, OS: Linux, CPU Frequency: 4099.454 MHz, CPU Physical cores: 6, Host memory: 33559 MB
+#-----------------------------------------------------------
+source PrepareInputs.tcl -notrace

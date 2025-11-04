@@ -1,0 +1,10 @@
+0.7
+2020.2
+Oct 13 2023
+20:21:30
+/home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.srcs/sim_1/new/Cordic_tb.vhd,1714574845,vhdl,,,,cordic_tb,,,,,,,,
+/home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.srcs/sim_1/new/Iteration_tb.vhd,1714568712,vhdl,,,,iteration_tb,,,,,,,,
+/home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.srcs/sim_1/new/PrepareInputs_tb.vhd,1714567491,vhdl,,,,prepareinputs_tb,,,,,,,,
+/home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.srcs/sources_1/new/Cordic.vhd,1714574596,vhdl,/home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.srcs/sim_1/new/Cordic_tb.vhd,,,cordic,,,,,,,,
+/home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.srcs/sources_1/new/Iteration.vhd,1714639938,vhdl,,,,iteration,,,,,,,,
+/home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.srcs/sources_1/new/PrepareInputs.vhd,1714565530,vhdl,/home/parto1/Documents/CordicHdl/cordicVivado/cordicVivado.srcs/sim_1/new/PrepareInputs_tb.vhd,,,prepareinputs,,,,,,,,

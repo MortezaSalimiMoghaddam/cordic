@@ -1,0 +1,34 @@
+clc;
+close all;
+clear all;
+ 
+Fs     = 2e8;
+cosine = fileread("output_file_cos.txt");
+sine   = fileread("output_file_sin.txt");
+
+
+% cosine2(0) = 0;
+% sine2(0)   = 0;
+% cosine2(length(cosine2)) = 0;
+% sine2(length(cosine2))   = 0;
+
+cos = str2num(cosine);
+sin = str2num(sine);
+L   = length(sin);
+
+% n    = L;
+% sin2 = [];
+% cos2 = [];
+% 
+% while n > 0
+%     sin2(n) = str2num(sin{n});
+%     cos2(n) = str2num(cos{n});
+%     n = n - 1;
+% end
+
+z   = cos + 1j*sin;
+
+
+figure(1)
+plot(linspace(-Fs/2, Fs/2, L), 10*log10(fftshift(abs((fft(z./2^(30)))))));
+

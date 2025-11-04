@@ -1,0 +1,12 @@
+
+{ 
+    crc :  261962471539720486  , 
+    ccp_crc :  0  , 
+    cmdline : " --incr --debug typical --relax --mt 8 -L xil_defaultlib -L secureip --snapshot Cordic_tb_behav xil_defaultlib.Cordic_tb" , 
+    buildDate : "Oct 13 2023" , 
+    buildTime : "20:21:30" , 
+    linkCmd : "/usr/bin/gcc -Wa,-W  -O -fPIC  -m64  -Wl,--no-as-needed  -Wl,--unresolved-symbols=ignore-all  -o \"xsim.dir/Cordic_tb_behav/xsimk\"   \"xsim.dir/Cordic_tb_behav/obj/xsim_0.lnx64.o\" \"xsim.dir/Cordic_tb_behav/obj/xsim_1.lnx64.o\" -L\"/media/parto1/684bee4a-98de-4731-93a9-3c54653d319d/Vivado/2023.2/lib/lnx64.o\" -lrdi_simulator_kernel    -L/media/parto1/684bee4a-98de-4731-93a9-3c54653d319d/Vivado/2023.2/lib/lnx64.o/../../tps/lnx64/gcc-9.3.0/bin/../lib64 -Wl,--disable-new-dtags -Wl,-rpath=/media/parto1/684bee4a-98de-4731-93a9-3c54653d319d/Vivado/2023.2/lib/lnx64.o/../../tps/lnx64/gcc-9.3.0/bin/../lib64 -lrdi_simbridge_kernel" , 
+    aggregate_nets : 
+    [ 
+    ] 
+} 
